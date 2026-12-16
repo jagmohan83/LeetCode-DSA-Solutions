@@ -194,6 +194,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0079-word-search](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0079-word-search/) | Medium |
 | [0098-validate-binary-search-tree](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0098-validate-binary-search-tree/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0200-number-of-islands](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
@@ -219,6 +220,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0072-edit-distance](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0072-edit-distance/) | Medium |
 | [0115-distinct-subsequences](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0115-distinct-subsequences/) | Hard |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0131-palindrome-partitioning](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0131-palindrome-partitioning/) | Medium |
 | [0132-palindrome-partitioning-ii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0198-house-robber](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0198-house-robber/) | Medium |
@@ -334,6 +336,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0098-validate-binary-search-tree](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0098-validate-binary-search-tree/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -343,6 +346,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0098-validate-binary-search-tree](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0098-validate-binary-search-tree/) | Medium |
+| [0124-binary-tree-maximum-path-sum](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
@@ -403,5 +407,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0124-binary-tree-maximum-path-sum](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
 <!---LeetCode Topics End-->
