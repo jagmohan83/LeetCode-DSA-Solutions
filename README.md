@@ -200,6 +200,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
 | [0733-flood-fill](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0733-flood-fill/) | Easy |
+| [0968-binary-tree-cameras](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0968-binary-tree-cameras/) | Hard |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -238,6 +239,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0516-longest-palindromic-subsequence](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0516-longest-palindromic-subsequence/) | Medium |
 | [0518-coin-change-ii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0518-coin-change-ii/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0746-min-cost-climbing-stairs/) | Easy |
+| [0968-binary-tree-cameras](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0968-binary-tree-cameras/) | Hard |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
@@ -341,6 +343,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0098-validate-binary-search-tree](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
+| [0968-binary-tree-cameras](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0968-binary-tree-cameras/) | Hard |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -351,6 +354,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0098-validate-binary-search-tree](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0098-validate-binary-search-tree/) | Medium |
 | [0124-binary-tree-maximum-path-sum](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
+| [0968-binary-tree-cameras](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0968-binary-tree-cameras/) | Hard |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -412,4 +416,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
+| [0968-binary-tree-cameras](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0968-binary-tree-cameras/) | Hard |
 <!---LeetCode Topics End-->
