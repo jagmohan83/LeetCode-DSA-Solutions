@@ -201,6 +201,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
 | [0733-flood-fill](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0733-flood-fill/) | Easy |
 | [0968-binary-tree-cameras](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0968-binary-tree-cameras/) | Hard |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -242,6 +243,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0968-binary-tree-cameras](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0968-binary-tree-cameras/) | Hard |
 | [1039-minimum-score-triangulation-of-polygon](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1039-minimum-score-triangulation-of-polygon/) | Medium |
 | [1143-longest-common-subsequence](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1143-longest-common-subsequence/) | Medium |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1547-minimum-cost-to-cut-a-stick/) | Hard |
 ## Math
 | Problem Name | Difficulty |
@@ -344,6 +346,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
 | [0968-binary-tree-cameras](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0968-binary-tree-cameras/) | Hard |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -355,6 +358,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
 | [0968-binary-tree-cameras](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0968-binary-tree-cameras/) | Hard |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -417,4 +421,5 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
 | [0968-binary-tree-cameras](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0968-binary-tree-cameras/) | Hard |
+| [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 <!---LeetCode Topics End-->
