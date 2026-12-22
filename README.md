@@ -172,6 +172,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0242-valid-anagram](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -201,6 +202,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
 | [0733-flood-fill](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0733-flood-fill/) | Easy |
 | [0968-binary-tree-cameras](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0968-binary-tree-cameras/) | Hard |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -208,6 +210,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0329-longest-increasing-path-in-a-matrix/) | Hard |
 | [0733-flood-fill](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0733-flood-fill/) | Easy |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -346,6 +349,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
 | [0968-binary-tree-cameras](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0968-binary-tree-cameras/) | Hard |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -358,6 +362,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
 | [0968-binary-tree-cameras](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0968-binary-tree-cameras/) | Hard |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 ## Algorithm X
 | Problem Name | Difficulty |
@@ -421,5 +426,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0124-binary-tree-maximum-path-sum](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0124-binary-tree-maximum-path-sum/) | Hard |
 | [0337-house-robber-iii](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0337-house-robber-iii/) | Medium |
 | [0968-binary-tree-cameras](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/0968-binary-tree-cameras/) | Hard |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
+## Binary Lifting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
+## Lowest Common Ancestor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/jagmohan83/LeetCode-DSA-Solutions/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 <!---LeetCode Topics End-->
